@@ -1,3 +1,21 @@
+:root {
+    /* Couleurs principales */
+    --primary-color: #312E81;
+    --secondary-color: #7C3AED;
+    --accent-color: #EC4899;
+
+    /* Couleurs neutres */
+    --white-color: #FFFFFF;
+    --light-color: #F3F4F6;
+
+    /* Dégradé */
+    --gradient-primary: linear-gradient(
+        135deg,
+        #312E81,
+        #7C3AED,
+        #EC4899
+    );
+}
 /* ==============================
    1. RÉINITIALISATION
 ================================= */
@@ -129,5 +147,102 @@ main section a:hover {
 
     main section p {
         font-size: 16px;
+    }
+}
+/* NAVIGATION */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    width: 100%;
+    background: #FFFFFF;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+    color: #312E81;
+}
+
+.logo img {
+    width: 43px;
+    height: 43px;
+}
+
+.logo-highlight {
+    color: #7C3AED;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #333333;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #7C3AED;
+}
+
+.nav-button {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #312E81, #7C3AED);
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: transform 0.3s ease;
+}
+
+.nav-button:hover {
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-button {
+        display: none;
     }
 }
