@@ -1,0 +1,133 @@
+/* ==============================
+   1. RÉINITIALISATION
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1f2937;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* ==============================
+   2. BARRE DE NAVIGATION
+================================= */
+
+header {
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #087443;
+    font-size: 26px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #374151;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #087443;
+}
+
+/* ==============================
+   3. SECTION ACCUEIL
+================================= */
+
+main section {
+    min-height: 500px;
+    padding: 100px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #f0fdf4;
+}
+
+main section h2 {
+    font-size: 42px;
+    color: #065f46;
+    margin-bottom: 20px;
+}
+
+main section p {
+    max-width: 650px;
+    font-size: 18px;
+    color: #4b5563;
+    margin-bottom: 30px;
+}
+
+main section a {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #087443;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+main section a:hover {
+    background-color: #065f46;
+}
+
+/* ==============================
+   4. RESPONSIVE
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    main section h2 {
+        font-size: 30px;
+    }
+
+    main section p {
+        font-size: 16px;
+    }
+}

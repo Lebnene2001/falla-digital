@@ -1,0 +1,16 @@
+# Configuration VS Code
+.vscode/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Dépendances
+node_modules/
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Variables d'environnement
+.env
