@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lebnene2001.github.io/falla-digital/sitemap.xml
